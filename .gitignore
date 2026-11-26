@@ -1,0 +1,52 @@
+# secrets
+.env
+.env.local
+.env.*.local
+
+# node
+node_modules/
+.pnpm-store/
+dist/
+build/
+*.tsbuildinfo
+
+# rust / tauri
+target/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/binaries/
+apps/desktop/src-tauri/resources/
+apps/desktop/src-tauri/gen/
+
+# playwright
+.playwright/
+playwright-report/
+test-results/
+
+# local runtime data (audits, screenshots, generated PDFs, sqlite)
+.data/
+audits/
+result/*.pdf
+seo-audit-*.pdf
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# LAUNCH_* launchers: portable Node, pnpm, caches, logs and the window profile
+.scanner/
+
+# Local credentials and generated data
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log

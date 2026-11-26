@@ -1,0 +1,10 @@
+{
+  "code": 7,
+  "message": "Permission to [resource-manager.folder <folder-id>, resource-manager.cloud <cloud-id>, organization-manager.organization <org-id>] denied",
+  "details": [
+    {
+      "@type": "type.googleapis.com/google.rpc.RequestInfo",
+      "requestId": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

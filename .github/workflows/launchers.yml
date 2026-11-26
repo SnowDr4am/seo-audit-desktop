@@ -1,0 +1,29 @@
+name: Launchers without Docker
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'LAUNCH_*'
+      - 'scripts/launch/**'
+      - 'scripts/validate/launch-no-docker.mjs'
+      - 'apps/local-server/**'
+      - 'apps/worker/**'
+      - 'packages/**'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/launchers.yml'
+jobs:
+  launch:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-14, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      # Node only runs the test harness. The clean copy downloads its own portable runtime.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Cold and warm launch with container tools blocked
+        run: node scripts/validate/launch-no-docker.mjs

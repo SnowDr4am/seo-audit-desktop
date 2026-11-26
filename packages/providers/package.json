@@ -1,0 +1,16 @@
+{
+  "name": "@scanner/providers",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@scanner/config": "workspace:*",
+    "@scanner/shared": "workspace:*"
+  },
+  "scripts": {
+    "test": "vitest run"
+  }
+}

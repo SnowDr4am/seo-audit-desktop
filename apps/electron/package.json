@@ -1,0 +1,10 @@
+{
+  "name": "@scanner/electron",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "main": "main.mjs",
+  "devDependencies": {
+    "electron": "44.4.5"
+  }
+}

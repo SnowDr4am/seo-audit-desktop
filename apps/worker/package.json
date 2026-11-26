@@ -1,0 +1,27 @@
+{
+  "name": "@scanner/worker",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "main": "dist/worker.cjs",
+  "dependencies": {
+    "@scanner/audit-core": "workspace:*",
+    "@scanner/config": "workspace:*",
+    "@scanner/crawler": "workspace:*",
+    "@scanner/persistence": "workspace:*",
+    "@scanner/providers": "workspace:*",
+    "@scanner/report-renderer": "workspace:*",
+    "@scanner/report-schema": "workspace:*",
+    "@scanner/shared": "workspace:*",
+    "better-sqlite3": "^11.10.0",
+    "playwright-core": "^1.55.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "audit": "node build.mjs && node dist/cli.cjs",
+    "test": "vitest run"
+  }
+}

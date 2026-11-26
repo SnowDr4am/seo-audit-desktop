@@ -1,0 +1,10 @@
+{
+  "name": "@scanner/local-server",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "main": "src/main.mjs",
+  "scripts": {
+    "test": "vitest run"
+  }
+}

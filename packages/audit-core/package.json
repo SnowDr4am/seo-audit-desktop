@@ -1,0 +1,20 @@
+{
+  "name": "@scanner/audit-core",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@scanner/analyzers": "workspace:*",
+    "@scanner/config": "workspace:*",
+    "@scanner/crawler": "workspace:*",
+    "@scanner/persistence": "workspace:*",
+    "@scanner/report-schema": "workspace:*",
+    "@scanner/shared": "workspace:*"
+  },
+  "scripts": {
+    "test": "vitest run"
+  }
+}

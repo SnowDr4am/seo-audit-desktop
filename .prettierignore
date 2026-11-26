@@ -1,0 +1,6 @@
+dist/
+node_modules/
+target/
+pnpm-lock.yaml
+apps/desktop/src-tauri/gen/
+.scanner/

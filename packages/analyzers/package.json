@@ -1,0 +1,18 @@
+{
+  "name": "@scanner/analyzers",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@scanner/config": "workspace:*",
+    "@scanner/report-schema": "workspace:*",
+    "@scanner/shared": "workspace:*",
+    "parse5": "^7.3.0"
+  },
+  "scripts": {
+    "test": "vitest run"
+  }
+}

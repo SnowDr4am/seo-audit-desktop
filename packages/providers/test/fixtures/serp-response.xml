@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<yandexsearch version="1.0">
+  <response date="20260908T090000">
+    <found priority="phrase">12400</found>
+    <results>
+      <grouping attr="d" mode="flat" groups-on-page="5" docs-in-group="1">
+        <page first="1" last="5">0</page>
+        <group>
+          <doc id="D1">
+            <url>https://competitor-a.example/ai-photo</url>
+            <domain>competitor-a.example</domain>
+            <title>ИИ <hlword>фотосессия</hlword> онлайн</title>
+            <passages><passage>Сделайте фотосессию за минуту &amp; без студии</passage></passages>
+          </doc>
+        </group>
+        <group>
+          <doc id="D2">
+            <url>https://competitor-b.example/</url>
+            <domain>www.competitor-b.example</domain>
+            <title>Нейросеть для фото</title>
+            <headline>Генерация фото по описанию</headline>
+          </doc>
+        </group>
+        <group>
+          <doc id="D3">
+            <url>https://audited-site.example/ru/ai-fotosessiya</url>
+            <domain>audited-site.example</domain>
+            <title>ИИ фотосессия — audited-site</title>
+            <passages><passage>Фотосессия с нейросетью</passage></passages>
+          </doc>
+        </group>
+      </grouping>
+    </results>
+  </response>
+</yandexsearch>

@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capabilities the audit window needs. Opening and exporting reports go through the app's own commands (src/artifacts.rs), which check the path against the app data directory — the opener and dialog plugin commands stay unreachable from the webview. The shell plugin is not listed either: the Node worker is spawned from Rust (src/worker.rs), where the ACL does not apply, so granting the window `shell:allow-spawn` would only hand a compromised page a Node process with arguments of its choosing.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
